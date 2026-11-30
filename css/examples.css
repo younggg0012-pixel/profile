@@ -69,8 +69,8 @@ body{
 	color: #000;
 	backdrop-filter: rgba(40, 32, 30, 0.35);
 }
-#menu li.active{
-	color: #333;
+#menu li.active a{
+	color: #640000;
 }
 #menu li a{
 	text-decoration:none;
@@ -90,6 +90,9 @@ body{
 	display:block;
 	font-size: 1.2rem;
 	color: #fff;
+}
+#menu li.active a{
+	color: #640000;
 }
 #menu{
 	position:fixed;
